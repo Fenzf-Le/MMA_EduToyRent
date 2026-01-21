@@ -71,6 +71,7 @@ A React Native assignment project: a toy store mobile app with simple e-commerce
 ├── /components     # Reusable UI components and Screen components
 ├── /storage        # MockAPI call and AsyncStorage configuration
 └── README.md
+```
 
 ## Features
 - Browse a list of toys (product list)
